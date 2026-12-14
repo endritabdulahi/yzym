@@ -1,4 +1,6 @@
 # Küçük Komutlar
+
+**Hazırlayanlar**  Endrit Abdulahi (24290874) ve Mohamed Leyle Lehbib (23291769)
 stories260K, İngilizce bir komutu drone için uçuş rotasına veya NAO için güreş stratejisine dönüştürür. **index.html** tarayıcıda çalışan deneyi, **report.html** ise Türkçe raporu açar. Çevrimdışı kullanım için **assets** klasörünü HTML dosyalarıyla birlikte tutun.
 
 ## Windows’ta çalıştırma
