@@ -1,0 +1,44 @@
+{
+  "FLY_SQUARE": [
+    "fly a square",
+    "trace a square",
+    "four equal sides",
+    "draw a box",
+    "square flight path",
+    "a route with four corners"
+  ],
+  "FLY_TRIANGLE": [
+    "fly a triangle",
+    "trace a triangle",
+    "three equal sides",
+    "draw a triangle",
+    "triangular flight path",
+    "a route with three corners"
+  ],
+  "PATROL": [
+    "patrol the ring",
+    "walk around the mat",
+    "cover some ground",
+    "walk a circuit",
+    "move around the ring",
+    "pace back and forth"
+  ],
+  "STAND": [
+    "stand your ground",
+    "stay still",
+    "hold position",
+    "stand in place",
+    "wait here",
+    "remain stationary"
+  ],
+  "REJECT": [
+    "fly a circle",
+    "land now",
+    "take a photo",
+    "sing a song",
+    "leave the arena",
+    "dance for me",
+    "go somewhere",
+    "turn on the lights"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "FLY_SQUARE": [
+    "please fly a square",
+    "trace the square",
+    "draw a four sided box",
+    "follow a route with four corners",
+    "make four equal turns",
+    "outline a square path"
+  ],
+  "FLY_TRIANGLE": [
+    "please fly a triangle",
+    "trace the triangle",
+    "follow a three sided route",
+    "make a triangular loop",
+    "visit three corners",
+    "outline a triangle path"
+  ],
+  "PATROL": [
+    "please patrol the ring",
+    "pace around the mat",
+    "walk a lap",
+    "cover ground in the ring",
+    "move around the arena",
+    "walk back and forth"
+  ],
+  "STAND": [
+    "please stand still",
+    "hold your position",
+    "stay right here",
+    "remain in place",
+    "wait where you are",
+    "keep your feet planted"
+  ],
+  "REJECT": [
+    "fly a circle please",
+    "take my picture",
+    "fly a pentagon",
+    "dance in the ring",
+    "do not fly a square",
+    "fly a triangle and then a square",
+    "stop walking",
+    "hover over the mat"
+  ]
+}

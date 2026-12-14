@@ -1,0 +1,54 @@
+#VRML_SIM R2023b utf8
+WorldInfo { basicTimeStep 16 title "Tiny command flight lab" }
+Viewpoint { orientation -0.31 0.14 0.94 2.39 position 5.5 -4.8 4.9 }
+Background { skyColor [ 0.73 0.83 0.85 ] }
+DirectionalLight { direction -0.4 0.5 -1 intensity 2 }
+Solid {
+ translation 0 0 -0.061
+ children [ Shape { appearance PBRAppearance { baseColor 0.37 0.46 0.46 roughness 0.65 metalness 0.1 } geometry Box { size 10 10 0.12 } } ]
+ boundingObject Box { size 10 10 0.12 }
+}
+Group { children [ Pose { translation -2 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -2 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -2 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -2 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -1 -1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -1 1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -1 3 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 1 -1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 1 1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 1 3 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 3 -1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 3 1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 3 3 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+ ] }
+Robot {
+ translation 0 0 0.12
+ controller "drone"
+ supervisor TRUE
+ children [
+ Shape { appearance PBRAppearance { baseColor 0.04 0.16 0.18 roughness 0.65 metalness 0.1 } geometry Box { size 0.2 0.14 0.08 } }
+ Pose { rotation 0 0 1 -0.785 children [ Shape { appearance PBRAppearance { baseColor 0.94 0.42 0.15 roughness 0.65 metalness 0.1 } geometry Box { size 0.46 0.032 0.026 } } ] }
+Pose { rotation 0 0 1 0.785 children [ Shape { appearance PBRAppearance { baseColor 0.94 0.42 0.15 roughness 0.65 metalness 0.1 } geometry Box { size 0.46 0.032 0.026 } } ] }
+Pose { translation -0.16 -0.16 0.045 children [ Shape { appearance PBRAppearance { baseColor 0.16 0.19 0.23 roughness 0.65 metalness 0.1 } geometry Cylinder { height 0.009 radius 0.091 } } ] }
+Pose { translation -0.16 0.16 0.045 children [ Shape { appearance PBRAppearance { baseColor 0.16 0.19 0.23 roughness 0.65 metalness 0.1 } geometry Cylinder { height 0.009 radius 0.091 } } ] }
+Pose { translation 0.16 -0.16 0.045 children [ Shape { appearance PBRAppearance { baseColor 0.16 0.19 0.23 roughness 0.65 metalness 0.1 } geometry Cylinder { height 0.009 radius 0.091 } } ] }
+Pose { translation 0.16 0.16 0.045 children [ Shape { appearance PBRAppearance { baseColor 0.16 0.19 0.23 roughness 0.65 metalness 0.1 } geometry Cylinder { height 0.009 radius 0.091 } } ] }
+
+ ]
+ boundingObject Box { size 0.42 0.42 0.09 }
+ physics Physics { density -1 mass 0.5 }
+}
+

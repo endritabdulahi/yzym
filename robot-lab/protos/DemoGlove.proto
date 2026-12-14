@@ -1,0 +1,29 @@
+#VRML_SIM R2023b utf8
+# Fixed forearm and padded glove for the local lightweight NAO variant.
+PROTO DemoGlove [
+  field SFString name "glove"
+  field SFString contactMaterial "default"
+  field SFColor color 0.6 0.6 0.6
+  field MFNode handSlot []
+] {
+  Solid {
+    name IS name
+    contactMaterial IS contactMaterial
+    children [
+      Pose { translation 0.039 0 0 children [
+        Shape { appearance PBRAppearance { baseColor 0.78 0.8 0.8 roughness 0.8 metalness 0 }
+                geometry Box { size 0.078 0.045 0.049 } }
+      ] }
+      Pose { translation 0.103 0 0 children [
+        Shape { appearance PBRAppearance { baseColor IS color roughness 0.85 metalness 0 }
+                geometry Sphere { radius 0.04 subdivision 1 } }
+      ] }
+      Group { children IS handSlot }
+    ]
+    boundingObject Group { children [
+      Pose { translation 0.039 0 0 children [ Box { size 0.078 0.045 0.049 } ] }
+      Pose { translation 0.103 0 0 children [ Sphere { radius 0.04 } ] }
+    ] }
+    physics Physics { density -1 mass 0.263 centerOfMass [ 0.078 0 0 ] }
+  }
+}

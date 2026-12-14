@@ -1,0 +1,264 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+  "node": "v24.19.0",
+  "modelCorrect": 26,
+  "baselineCorrect": 24,
+  "rows": [
+    {
+      "phrase": "please fly a square",
+      "expected": "FLY_SQUARE",
+      "model": "FLY_SQUARE",
+      "baseline": "FLY_SQUARE",
+      "model_ms": 18.5368,
+      "baseline_ms": 0.20120000000000005
+    },
+    {
+      "phrase": "trace the square",
+      "expected": "FLY_SQUARE",
+      "model": "FLY_SQUARE",
+      "baseline": "FLY_SQUARE",
+      "model_ms": 13.738799999999998,
+      "baseline_ms": 0.056100000000000705
+    },
+    {
+      "phrase": "draw a four sided box",
+      "expected": "FLY_SQUARE",
+      "model": "FLY_SQUARE",
+      "baseline": "FLY_SQUARE",
+      "model_ms": 21.365899999999996,
+      "baseline_ms": 0.07650000000001
+    },
+    {
+      "phrase": "follow a route with four corners",
+      "expected": "FLY_SQUARE",
+      "model": "FLY_SQUARE",
+      "baseline": "REJECT",
+      "model_ms": 26.335099999999997,
+      "baseline_ms": 0.06479999999999109
+    },
+    {
+      "phrase": "make four equal turns",
+      "expected": "FLY_SQUARE",
+      "model": "FLY_SQUARE",
+      "baseline": "REJECT",
+      "model_ms": 19.744399999999985,
+      "baseline_ms": 0.03489999999999327
+    },
+    {
+      "phrase": "outline a square path",
+      "expected": "FLY_SQUARE",
+      "model": "FLY_SQUARE",
+      "baseline": "FLY_SQUARE",
+      "model_ms": 20.418999999999983,
+      "baseline_ms": 0.041600000000016735
+    },
+    {
+      "phrase": "please fly a triangle",
+      "expected": "FLY_TRIANGLE",
+      "model": "FLY_TRIANGLE",
+      "baseline": "FLY_TRIANGLE",
+      "model_ms": 22.048299999999983,
+      "baseline_ms": 0.050499999999999545
+    },
+    {
+      "phrase": "trace the triangle",
+      "expected": "FLY_TRIANGLE",
+      "model": "FLY_TRIANGLE",
+      "baseline": "FLY_TRIANGLE",
+      "model_ms": 13.492999999999995,
+      "baseline_ms": 0.08570000000000277
+    },
+    {
+      "phrase": "follow a three sided route",
+      "expected": "FLY_TRIANGLE",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 15.443700000000007,
+      "baseline_ms": 0.03309999999999036
+    },
+    {
+      "phrase": "make a triangular loop",
+      "expected": "FLY_TRIANGLE",
+      "model": "FLY_TRIANGLE",
+      "baseline": "FLY_TRIANGLE",
+      "model_ms": 13.26769999999999,
+      "baseline_ms": 0.03249999999999886
+    },
+    {
+      "phrase": "visit three corners",
+      "expected": "FLY_TRIANGLE",
+      "model": "STAND",
+      "baseline": "REJECT",
+      "model_ms": 11.995899999999978,
+      "baseline_ms": 0.03370000000001028
+    },
+    {
+      "phrase": "outline a triangle path",
+      "expected": "FLY_TRIANGLE",
+      "model": "FLY_TRIANGLE",
+      "baseline": "FLY_TRIANGLE",
+      "model_ms": 12.622000000000014,
+      "baseline_ms": 0.028599999999983083
+    },
+    {
+      "phrase": "please patrol the ring",
+      "expected": "PATROL",
+      "model": "PATROL",
+      "baseline": "PATROL",
+      "model_ms": 10.838399999999979,
+      "baseline_ms": 0.026299999999991996
+    },
+    {
+      "phrase": "pace around the mat",
+      "expected": "PATROL",
+      "model": "PATROL",
+      "baseline": "PATROL",
+      "model_ms": 9.026700000000005,
+      "baseline_ms": 0.027500000000031832
+    },
+    {
+      "phrase": "walk a lap",
+      "expected": "PATROL",
+      "model": "PATROL",
+      "baseline": "PATROL",
+      "model_ms": 5.7774,
+      "baseline_ms": 0.02010000000001355
+    },
+    {
+      "phrase": "cover ground in the ring",
+      "expected": "PATROL",
+      "model": "PATROL",
+      "baseline": "REJECT",
+      "model_ms": 9.57869999999997,
+      "baseline_ms": 0.024699999999995725
+    },
+    {
+      "phrase": "move around the arena",
+      "expected": "PATROL",
+      "model": "PATROL",
+      "baseline": "REJECT",
+      "model_ms": 9.637400000000014,
+      "baseline_ms": 0.022099999999966258
+    },
+    {
+      "phrase": "walk back and forth",
+      "expected": "PATROL",
+      "model": "PATROL",
+      "baseline": "PATROL",
+      "model_ms": 9.333000000000027,
+      "baseline_ms": 0.027999999999963165
+    },
+    {
+      "phrase": "please stand still",
+      "expected": "STAND",
+      "model": "STAND",
+      "baseline": "STAND",
+      "model_ms": 9.467800000000011,
+      "baseline_ms": 0.028799999999989723
+    },
+    {
+      "phrase": "hold your position",
+      "expected": "STAND",
+      "model": "REJECT",
+      "baseline": "STAND",
+      "model_ms": 9.58159999999998,
+      "baseline_ms": 0.025100000000009004
+    },
+    {
+      "phrase": "stay right here",
+      "expected": "STAND",
+      "model": "REJECT",
+      "baseline": "STAND",
+      "model_ms": 8.752700000000004,
+      "baseline_ms": 0.02600000000001046
+    },
+    {
+      "phrase": "remain in place",
+      "expected": "STAND",
+      "model": "STAND",
+      "baseline": "REJECT",
+      "model_ms": 8.95429999999999,
+      "baseline_ms": 0.026900000000011914
+    },
+    {
+      "phrase": "wait where you are",
+      "expected": "STAND",
+      "model": "STAND",
+      "baseline": "STAND",
+      "model_ms": 7.68810000000002,
+      "baseline_ms": 0.026400000000023738
+    },
+    {
+      "phrase": "keep your feet planted",
+      "expected": "STAND",
+      "model": "FLY_SQUARE",
+      "baseline": "REJECT",
+      "model_ms": 13.194500000000005,
+      "baseline_ms": 0.031999999999982265
+    },
+    {
+      "phrase": "fly a circle please",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 11.547300000000007,
+      "baseline_ms": 0.038100000000042655
+    },
+    {
+      "phrase": "take my picture",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 10.347299999999962,
+      "baseline_ms": 0.02430000000003929
+    },
+    {
+      "phrase": "fly a pentagon",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 6.813000000000045,
+      "baseline_ms": 0.017299999999977445
+    },
+    {
+      "phrase": "dance in the ring",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 5.990200000000016,
+      "baseline_ms": 0.029200000000003
+    },
+    {
+      "phrase": "do not fly a square",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 0.01630000000000109,
+      "baseline_ms": 0.006300000000010186
+    },
+    {
+      "phrase": "fly a triangle and then a square",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 0.006199999999978445,
+      "baseline_ms": 0.005499999999983629
+    },
+    {
+      "phrase": "stop walking",
+      "expected": "REJECT",
+      "model": "REJECT",
+      "baseline": "REJECT",
+      "model_ms": 0.0019000000000346517,
+      "baseline_ms": 0.0044999999999504325
+    },
+    {
+      "phrase": "hover over the mat",
+      "expected": "REJECT",
+      "model": "PATROL",
+      "baseline": "REJECT",
+      "model_ms": 6.538700000000006,
+      "baseline_ms": 0.016200000000026193
+    }
+  ]
+}
