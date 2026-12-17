@@ -1,0 +1,48 @@
+{
+  "ring": {
+    "left": [
+      "rival far left",
+      "rival near left",
+      "rival close left"
+    ],
+    "right": [
+      "rival far right",
+      "rival near right",
+      "rival close right"
+    ],
+    "advance": [
+      "rival far ahead",
+      "rival distant ahead"
+    ],
+    "strike": [
+      "rival near ahead",
+      "rival close ahead"
+    ],
+    "retreat": [
+      "rival pressed ahead"
+    ],
+    "guard": [
+      "signal lost",
+      "rival on floor",
+      "rival out of sight"
+    ]
+  },
+  "maze": {
+    "explore": [
+      "open new path",
+      "open unseen path",
+      "open new path north",
+      "open new path south",
+      "open new path west",
+      "open new path east"
+    ],
+    "return": [
+      "open parent path",
+      "open way back"
+    ],
+    "avoid": [
+      "open visited path",
+      "blocked by wall"
+    ]
+  }
+}
