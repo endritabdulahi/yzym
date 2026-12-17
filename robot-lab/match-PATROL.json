@@ -1,23 +1,20 @@
 {
   "strategy": "PATROL",
-  "winner": "blue",
+  "winner": "red",
   "falls": [
-    10,
-    15
+    4,
+    3
   ],
-  "seconds": 172.36,
+  "seconds": 60.6,
   "points": [
-    25,
-    17
+    5,
+    10
   ],
   "decision": "knockout",
   "ko_ms": [
-    10040,
-    440
+    0,
+    10040
   ],
-  "demo_assists": [
-    1,
-    4
-  ],
-  "edge_breaks": 1
+  "red_policy": "model",
+  "blue_policy": "rules"
 }

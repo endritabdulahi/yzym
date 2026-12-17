@@ -1,0 +1,686 @@
+{
+  "strategy": "PATROL",
+  "winner": "blue",
+  "falls": [
+    2,
+    1
+  ],
+  "seconds": 23.96,
+  "points": [
+    0,
+    0
+  ],
+  "decision": "knockout",
+  "ko_ms": [
+    10040,
+    0
+  ],
+  "red_policy": "rules",
+  "blue_policy": "rules",
+  "red": [
+    {
+      "t": 0.6,
+      "sensor": [
+        -5.4580627223327065e-06,
+        0.3872014508418748,
+        -0.014882452513686917
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    },
+    {
+      "t": 1.4,
+      "sensor": [
+        0.1271407739497748,
+        0.3468544575252175,
+        -0.04049774758391028
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    },
+    {
+      "t": 2.2,
+      "sensor": [
+        0.04179690718741882,
+        0.2869622868909978,
+        -0.031638657839254576
+      ],
+      "text": "rival near ahead",
+      "state": "walk",
+      "action": "strike"
+    },
+    {
+      "t": 3.0,
+      "sensor": [
+        0.8115023006576056,
+        0.2578084853824639,
+        -0.006687887444191576
+      ],
+      "text": "rival near left",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 3.8,
+      "sensor": [
+        1.1916935297605156,
+        0.17836304876340545,
+        0.27339862832803763
+      ],
+      "text": "rival near left",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 4.6,
+      "sensor": [
+        0.627257427241204,
+        0.13315859177114825,
+        0.2682624903830669
+      ],
+      "text": "rival near left",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 5.4,
+      "sensor": [
+        -0.20005948618635425,
+        0.29911217858743167,
+        0.17924014625702153
+      ],
+      "text": "rival near ahead",
+      "state": "rise",
+      "action": "strike"
+    },
+    {
+      "t": 6.2,
+      "sensor": [
+        -0.08687793007195214,
+        0.3433397694324136,
+        0.14422542907236763
+      ],
+      "text": "rival far ahead",
+      "state": "rise",
+      "action": "advance"
+    },
+    {
+      "t": 7.0,
+      "sensor": [
+        -0.6867464136417134,
+        0.39202677958298837,
+        -0.02958777030583873
+      ],
+      "text": "rival far right",
+      "state": "rise",
+      "action": "right"
+    },
+    {
+      "t": 7.8,
+      "sensor": [
+        -1.4066314242428677,
+        0.3720271422300534,
+        -0.39764046124293106
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 8.6,
+      "sensor": [
+        -1.8595852875606727,
+        0.6092958909083822,
+        -0.2943680601423736
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 9.4,
+      "sensor": [
+        -1.2052791345063472,
+        0.5839806409471726,
+        -0.18048801418221833
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 10.2,
+      "sensor": [
+        -1.8742370302485971,
+        0.5873149810090912,
+        -0.19689880727387266
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 11.0,
+      "sensor": [
+        -2.6178796289080175,
+        0.6015741940069711,
+        -0.32056732761782963
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 11.8,
+      "sensor": [
+        -2.700497702239889,
+        0.7221111171086865,
+        -0.27499901527104315
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 12.6,
+      "sensor": [
+        -2.7287518045193684,
+        0.8822738847768108,
+        0.09961767936242844
+      ],
+      "text": "rival far right",
+      "state": "settle",
+      "action": "right"
+    },
+    {
+      "t": 13.4,
+      "sensor": [
+        -2.679792125371864,
+        1.0618578767837417,
+        -0.28449469056354254
+      ],
+      "text": "rival on floor",
+      "state": "walk",
+      "action": "retreat"
+    },
+    {
+      "t": 14.2,
+      "sensor": [
+        -1.4886473872467807,
+        0.46392992184222726,
+        -1.327245372032548
+      ],
+      "text": "rival on floor",
+      "state": "walk",
+      "action": "retreat"
+    },
+    {
+      "t": 15.0,
+      "sensor": [
+        0.26744616221712597,
+        0.3145169003871168,
+        -1.5229275295799858
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 15.8,
+      "sensor": [
+        1.4721248459768606,
+        0.679631016537122,
+        -1.3394609268094968
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 16.6,
+      "sensor": [
+        2.0620369821611715,
+        0.8851429315767604,
+        -1.1177913382835305
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 17.4,
+      "sensor": [
+        1.8545710239879174,
+        1.247513965093499,
+        -0.6449920852806336
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 18.2,
+      "sensor": [
+        2.478999844847041,
+        1.4217888385432251,
+        -0.05397570468495527
+      ],
+      "text": "rival far left",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 19.0,
+      "sensor": [
+        2.5293639467956486,
+        1.4227777229272125,
+        0.049691185294523335
+      ],
+      "text": "rival far left",
+      "state": "settle",
+      "action": "left"
+    },
+    {
+      "t": 19.8,
+      "sensor": [
+        2.481293136813603,
+        1.442931580493575,
+        0.04105349361520217
+      ],
+      "text": "rival far left",
+      "state": "walk",
+      "action": "left"
+    },
+    {
+      "t": 20.6,
+      "sensor": [
+        2.23064908335096,
+        1.4478889294105086,
+        0.049639741994191626
+      ],
+      "text": "rival far left",
+      "state": "walk",
+      "action": "left"
+    },
+    {
+      "t": 21.4,
+      "sensor": [
+        1.953905187092251,
+        1.4335693183788223,
+        0.04961875984237841
+      ],
+      "text": "rival far left",
+      "state": "walk",
+      "action": "left"
+    },
+    {
+      "t": 22.2,
+      "sensor": [
+        1.6883177573192698,
+        1.4081325345703695,
+        0.0503747282526219
+      ],
+      "text": "rival far left",
+      "state": "walk",
+      "action": "left"
+    },
+    {
+      "t": 23.0,
+      "sensor": [
+        1.385598234043823,
+        1.3821874628407218,
+        0.050585164856153275
+      ],
+      "text": "rival far left",
+      "state": "walk",
+      "action": "left"
+    },
+    {
+      "t": 23.8,
+      "sensor": [
+        1.0762583834224055,
+        1.2624699798904127,
+        0.05555488723759212
+      ],
+      "text": "rival far left",
+      "state": "walk",
+      "action": "left"
+    }
+  ],
+  "blue": [
+    {
+      "t": 0.6,
+      "sensor": [
+        -4.2887211304070445e-06,
+        0.38573744507754315,
+        -0.01500756597603764
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    },
+    {
+      "t": 1.4,
+      "sensor": [
+        0.08657604828504592,
+        0.3439385015478578,
+        -0.004174647765831263
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    },
+    {
+      "t": 2.2,
+      "sensor": [
+        0.036019998106212085,
+        0.2581586751996363,
+        -0.13187033533163572
+      ],
+      "text": "rival near ahead",
+      "state": "walk",
+      "action": "strike"
+    },
+    {
+      "t": 3.0,
+      "sensor": [
+        0.3915905838664404,
+        0.191201834195417,
+        -0.16985994580199357
+      ],
+      "text": "rival near ahead",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 3.8,
+      "sensor": [
+        1.710953742138819,
+        0.21464187007160443,
+        -0.23958520109867867
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 4.6,
+      "sensor": [
+        0.9933985335683504,
+        0.26525203229440414,
+        -0.13853471717855836
+      ],
+      "text": "rival near left",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 5.4,
+      "sensor": [
+        1.0717582577412215,
+        0.3481396919090566,
+        0.018623324195480434
+      ],
+      "text": "rival far left",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 6.2,
+      "sensor": [
+        1.2616624394771956,
+        0.3669360375628016,
+        0.06463556158034442
+      ],
+      "text": "rival far left",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 7.0,
+      "sensor": [
+        1.2047698585172189,
+        0.38029705504407174,
+        0.10164636883768073
+      ],
+      "text": "rival far left",
+      "state": "rise",
+      "action": "left"
+    },
+    {
+      "t": 7.8,
+      "sensor": [
+        -0.23497759686335473,
+        0.5313595201890219,
+        -0.16949469700189118
+      ],
+      "text": "rival far ahead",
+      "state": "settle",
+      "action": "advance"
+    },
+    {
+      "t": 8.6,
+      "sensor": [
+        -1.5412846776419689,
+        0.6721793121181471,
+        -0.0648596963333602
+      ],
+      "text": "rival far right",
+      "state": "rise",
+      "action": "right"
+    },
+    {
+      "t": 9.4,
+      "sensor": [
+        -1.6112355681219097,
+        0.6101668023992151,
+        -0.03346484612578521
+      ],
+      "text": "rival far right",
+      "state": "rise",
+      "action": "right"
+    },
+    {
+      "t": 10.2,
+      "sensor": [
+        -1.826538054878746,
+        0.5938099901257522,
+        0.1750487414290836
+      ],
+      "text": "rival far right",
+      "state": "rise",
+      "action": "right"
+    },
+    {
+      "t": 11.0,
+      "sensor": [
+        -2.4436907721885985,
+        0.6694792034580659,
+        -0.127625771967219
+      ],
+      "text": "rival far right",
+      "state": "rise",
+      "action": "right"
+    },
+    {
+      "t": 11.8,
+      "sensor": [
+        -3.0153320970503747,
+        0.7575882581801703,
+        -0.15230656677506083
+      ],
+      "text": "rival far right",
+      "state": "rise",
+      "action": "right"
+    },
+    {
+      "t": 12.6,
+      "sensor": [
+        -2.622649281736126,
+        0.8332563794627388,
+        -0.3124030804785352
+      ],
+      "text": "rival on floor",
+      "state": "rise",
+      "action": "retreat"
+    },
+    {
+      "t": 13.4,
+      "sensor": [
+        -2.0562221716363194,
+        1.0976265462315906,
+        0.005730726595938929
+      ],
+      "text": "rival far right",
+      "state": "settle",
+      "action": "right"
+    },
+    {
+      "t": 14.2,
+      "sensor": [
+        -1.9038409255062008,
+        1.3893780893585668,
+        -0.191026691953394
+      ],
+      "text": "rival on floor",
+      "state": "walk",
+      "action": "retreat"
+    },
+    {
+      "t": 15.0,
+      "sensor": [
+        -1.8610886372094029,
+        1.5277982442223415,
+        -0.2850231286419309
+      ],
+      "text": "rival on floor",
+      "state": "walk",
+      "action": "retreat"
+    },
+    {
+      "t": 15.8,
+      "sensor": [
+        -1.9264228826385594,
+        1.4785810394299312,
+        -0.26274817773482095
+      ],
+      "text": "rival on floor",
+      "state": "walk",
+      "action": "retreat"
+    },
+    {
+      "t": 16.6,
+      "sensor": [
+        -2.014221409740932,
+        1.4187117513784375,
+        -0.15364003111124608
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 17.4,
+      "sensor": [
+        -1.8052676663497313,
+        1.3988946295300464,
+        -0.14374628396297953
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 18.2,
+      "sensor": [
+        -1.4936352446890813,
+        1.4224090196644976,
+        -0.022782824046035263
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 19.0,
+      "sensor": [
+        -1.208790865282001,
+        1.4192301998669352,
+        -0.04804861892634181
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 19.8,
+      "sensor": [
+        -0.9924903612449978,
+        1.4382820863711745,
+        -0.06523714631905302
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 20.6,
+      "sensor": [
+        -0.7315645323063006,
+        1.444237662885701,
+        -0.07326776312161415
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 21.4,
+      "sensor": [
+        -0.4818231017001525,
+        1.4326942474307285,
+        -0.06942505612002721
+      ],
+      "text": "rival far right",
+      "state": "walk",
+      "action": "right"
+    },
+    {
+      "t": 22.2,
+      "sensor": [
+        -0.2310672087090801,
+        1.4084348069711632,
+        -0.051817140244251984
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    },
+    {
+      "t": 23.0,
+      "sensor": [
+        -0.2653787323818449,
+        1.3801264079002327,
+        -0.05620020558832539
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    },
+    {
+      "t": 23.8,
+      "sensor": [
+        -0.2715772652777565,
+        1.2571799773283072,
+        -0.06143394904056665
+      ],
+      "text": "rival far ahead",
+      "state": "walk",
+      "action": "advance"
+    }
+  ],
+  "seed": 41,
+  "gap": 0.38
+}

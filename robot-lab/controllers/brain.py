@@ -53,3 +53,6 @@ class Brain:
         if self.process.poll() is None:
             self.process.terminate()
         self.process.wait()
+        self.process.stdin.close()
+        self.process.stdout.close()
+        atexit.unregister(self.close)
