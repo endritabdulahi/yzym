@@ -1,0 +1,188 @@
+#VRML_SIM R2023b utf8
+WorldInfo { basicTimeStep 16 title "Tiny command flight lab" }
+Viewpoint { orientation -0.31 0.14 0.94 2.39 position 5.6 -4.4 7.2 }
+Background { skyColor [ 0.73 0.83 0.85 ] }
+DirectionalLight { direction -0.4 0.5 -1 intensity 2 }
+Solid {
+ translation 0 0 -0.061
+ children [ Shape { appearance PBRAppearance { baseColor 0.37 0.46 0.46 roughness 0.65 metalness 0.1 } geometry Box { size 10 10 0.12 } } ]
+ boundingObject Box { size 10 10 0.12 }
+}
+Group { children [ Pose { translation -2 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -2 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -2 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -2 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -1 -1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -1 1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation -1 3 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 0 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 1 -1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 1 1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 1 3 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 2 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 3 -1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 3 1 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 3 3 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 -2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 0 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 2 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+Pose { translation 4 4 -0.011 children [ Shape { appearance PBRAppearance { baseColor 0.44 0.53 0.53 roughness 0.65 metalness 0.1 } geometry Box { size 1 1 0.02 } } ] }
+ ] }
+Solid {
+ name "wall0"
+ translation -0.5 1.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 4 1.7 } } ]
+ boundingObject Box { size 0.05 4 1.7 }
+}
+Solid {
+ name "wall1"
+ translation 3.5 1.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 4 1.7 } } ]
+ boundingObject Box { size 0.05 4 1.7 }
+}
+Solid {
+ name "wall2"
+ translation 1.5 -0.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 4 0.05 1.7 } } ]
+ boundingObject Box { size 4 0.05 1.7 }
+}
+Solid {
+ name "wall3"
+ translation 1 3.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 3 0.05 1.7 } } ]
+ boundingObject Box { size 3 0.05 1.7 }
+}
+Solid {
+ name "wall4"
+ translation 0 0.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 1 0.05 1.7 } } ]
+ boundingObject Box { size 1 0.05 1.7 }
+}
+Solid {
+ name "wall5"
+ translation 1.5 1 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 1 1.7 } } ]
+ boundingObject Box { size 0.05 1 1.7 }
+}
+Solid {
+ name "wall6"
+ translation 1 1.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 1 0.05 1.7 } } ]
+ boundingObject Box { size 1 0.05 1.7 }
+}
+Solid {
+ name "wall7"
+ translation 3 1.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 1 0.05 1.7 } } ]
+ boundingObject Box { size 1 0.05 1.7 }
+}
+Solid {
+ name "wall8"
+ translation 0 2.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 1 0.05 1.7 } } ]
+ boundingObject Box { size 1 0.05 1.7 }
+}
+Solid {
+ name "wall9"
+ translation 2 2.5 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 1 0.05 1.7 } } ]
+ boundingObject Box { size 1 0.05 1.7 }
+}
+Solid {
+ name "wall10"
+ translation 2.5 0 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 1 1.7 } } ]
+ boundingObject Box { size 0.05 1 1.7 }
+}
+Solid {
+ name "wall11"
+ translation 2.5 1 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 1 1.7 } } ]
+ boundingObject Box { size 0.05 1 1.7 }
+}
+Solid {
+ name "wall12"
+ translation 0.5 1 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 1 1.7 } } ]
+ boundingObject Box { size 0.05 1 1.7 }
+}
+Solid {
+ name "wall13"
+ translation 1.5 3 0.85
+ children [ Shape { appearance PBRAppearance { baseColor 0.24 0.38 0.43 } geometry Box { size 0.05 1 1.7 } } ]
+ boundingObject Box { size 0.05 1 1.7 }
+}
+Robot {
+ translation 0 0 0.12
+ controller "drone"
+ controllerArgs [ "maze" ]
+ supervisor TRUE
+ children [
+ GPS {}
+ Gyro {}
+ InertialUnit {}
+ Shape { appearance PBRAppearance { baseColor 0.04 0.16 0.18 } geometry Box { size 0.2 0.14 0.08 } }
+ Pose { rotation 0 0 1 -0.785 children [ Shape { appearance PBRAppearance { baseColor 0.94 0.42 0.15 } geometry Box { size 0.46 0.032 0.026 } } ] }
+ Pose { rotation 0 0 1 0.785 children [ Shape { appearance PBRAppearance { baseColor 0.94 0.42 0.15 } geometry Box { size 0.46 0.032 0.026 } } ] }
+ Propeller {
+   shaftAxis 0 0 1
+   centerOfThrust 0.16 0.16 0.045
+   thrustConstants 0.0001 0
+   torqueConstants 2e-06 0
+   device RotationalMotor { name "motor0" maxVelocity 210 maxTorque 10000 }
+   fastHelix Solid {
+     translation 0.16 0.16 0.045
+     name "rotor0"
+     children [ Shape { appearance PBRAppearance { baseColor 0.1 0.15 0.2 transparency 0.25 } geometry Cylinder { height 0.009 radius 0.091 } } ]
+   }
+ }
+ Propeller {
+   shaftAxis 0 0 1
+   centerOfThrust 0.16 -0.16 0.045
+   thrustConstants 0.0001 0
+   torqueConstants -2e-06 0
+   device RotationalMotor { name "motor1" maxVelocity 210 maxTorque 10000 }
+   fastHelix Solid {
+     translation 0.16 -0.16 0.045
+     name "rotor1"
+     children [ Shape { appearance PBRAppearance { baseColor 0.1 0.15 0.2 transparency 0.25 } geometry Cylinder { height 0.009 radius 0.091 } } ]
+   }
+ }
+ Propeller {
+   shaftAxis 0 0 1
+   centerOfThrust -0.16 -0.16 0.045
+   thrustConstants 0.0001 0
+   torqueConstants 2e-06 0
+   device RotationalMotor { name "motor2" maxVelocity 210 maxTorque 10000 }
+   fastHelix Solid {
+     translation -0.16 -0.16 0.045
+     name "rotor2"
+     children [ Shape { appearance PBRAppearance { baseColor 0.1 0.15 0.2 transparency 0.25 } geometry Cylinder { height 0.009 radius 0.091 } } ]
+   }
+ }
+ Propeller {
+   shaftAxis 0 0 1
+   centerOfThrust -0.16 0.16 0.045
+   thrustConstants 0.0001 0
+   torqueConstants -2e-06 0
+   device RotationalMotor { name "motor3" maxVelocity 210 maxTorque 10000 }
+   fastHelix Solid {
+     translation -0.16 0.16 0.045
+     name "rotor3"
+     children [ Shape { appearance PBRAppearance { baseColor 0.1 0.15 0.2 transparency 0.25 } geometry Cylinder { height 0.009 radius 0.091 } } ]
+   }
+ }
+ DistanceSensor { name "east" rotation 0 0 1 0 lookupTable [ 0 0 0, 2 2 0 ] }
+ DistanceSensor { name "north" rotation 0 0 1 1.5707963 lookupTable [ 0 0 0, 2 2 0 ] }
+ DistanceSensor { name "west" rotation 0 0 1 3.14159265 lookupTable [ 0 0 0, 2 2 0 ] }
+ DistanceSensor { name "south" rotation 0 0 1 -1.5707963 lookupTable [ 0 0 0, 2 2 0 ] }
+ ]
+ boundingObject Box { size 0.48 0.48 0.09 }
+ physics Physics { density -1 mass 0.5 }
+}

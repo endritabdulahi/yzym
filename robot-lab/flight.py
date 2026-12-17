@@ -1,4 +1,4 @@
-"""Position controller shared by the Webots ideal-thrust drone and reference plant."""
+"""Position loop and reference plant. Webots tracks the targets with four motors."""
 from math import dist, sqrt
 
 MASS = 0.5
