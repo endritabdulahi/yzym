@@ -9,10 +9,12 @@ def read(name):
 def binary(name):
     return base64.b64encode((root / "model" / name).read_bytes()).decode()
 traces = {}
-for action in ["FLY_SQUARE", "FLY_TRIANGLE"]:
+for action in ["FLY_SQUARE", "FLY_TRIANGLE", "MAZE"]:
     measured = root / ("webots-" + action + ".json")
     if measured.exists() and read(measured)["completed"]:
         traces[action] = dict(samples=read(measured)["samples"][::4] + [read(measured)["samples"][-1]], source="Webots uçuş kaydı")
+    elif action == "MAZE":
+        raise RuntimeError("Run a complete maze flight before publishing")
     else:
         traces[action] = dict(samples=read("reference-" + action + ".json"), source="Noktasal kütle referans kaydı")
 match = root / "match.txt"
